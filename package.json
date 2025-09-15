@@ -1,0 +1,44 @@
+{
+  "name": "devtools-cli",
+  "version": "1.0.0",
+  "description": "🛠️ CLI Tool completa para desenvolvedores - Gerador de projetos, utilitários e muito mais",
+  "main": "bin/devtools.js",
+  "bin": {
+    "devtools": "./bin/devtools.js",
+    "dt": "./bin/devtools.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node bin/devtools.js",
+    "dev": "node bin/devtools.js"
+  },
+  "keywords": [
+    "cli",
+    "developer",
+    "tools",
+    "generator",
+    "utility",
+    "productivity"
+  ],
+  "author": "Jefferson Oliveira",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1",
+    "fs-extra": "^11.1.1",
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jeffersonp2/devtools-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jeffersonp2/devtools-cli/issues"
+  },
+  "homepage": "https://github.com/Jeffersonp2/devtools-cli#readme"
+}
